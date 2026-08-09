@@ -1,0 +1,114 @@
+{
+  "satir": 7043,
+  "sutun": 21,
+  "churn_orani": 26.54,
+  "ayrilan": 1869,
+  "kalan": 5174,
+  "bos_totalcharges": 11,
+  "oran_Contract": {
+    "Month-to-month": 42.7,
+    "One year": 11.3,
+    "Two year": 2.8
+  },
+  "oran_InternetService": {
+    "DSL": 19.0,
+    "Fiber optic": 41.9,
+    "No": 7.4
+  },
+  "oran_PaymentMethod": {
+    "Bank transfer (automatic)": 16.7,
+    "Credit card (automatic)": 15.2,
+    "Electronic check": 45.3,
+    "Mailed check": 19.1
+  },
+  "oran_TechSupport": {
+    "No": 41.6,
+    "No internet service": 7.4,
+    "Yes": 15.2
+  },
+  "tenure_ayrilan_medyan": 10.0,
+  "tenure_kalan_medyan": 38.0,
+  "ucret_ayrilan_ort": 74.44,
+  "ucret_kalan_ort": 61.27,
+  "tenure_egrisi": {
+    "0-6 ay": 52.9,
+    "7-12 ay": 35.9,
+    "13-24 ay": 28.7,
+    "25-48 ay": 20.4,
+    "49-72 ay": 9.5
+  },
+  "servis_oran": {
+    "0": 21.4,
+    "1": 45.8,
+    "2": 35.8,
+    "3": 27.4,
+    "4": 22.3,
+    "5": 12.4,
+    "6": 5.3
+  },
+  "otomatik_odeme_oran": {
+    "0": 34.7,
+    "1": 16.0
+  },
+  "oznitelik_sayisi": 34,
+  "train_n": 5634,
+  "test_n": 1409,
+  "tablo": [
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.802,
+      "Precision": 0.6703,
+      "Recall": 0.5,
+      "F1": 0.5727,
+      "ROC-AUC": 0.8426
+    },
+    {
+      "Model": "Lojistik Regresyon",
+      "Accuracy": 0.807,
+      "Precision": 0.6594,
+      "Recall": 0.5642,
+      "F1": 0.6081,
+      "ROC-AUC": 0.8421
+    },
+    {
+      "Model": "KNN (k=15)",
+      "Accuracy": 0.775,
+      "Precision": 0.5812,
+      "Recall": 0.5455,
+      "F1": 0.5628,
+      "ROC-AUC": 0.8148
+    }
+  ],
+  "cv_mean": 0.8452,
+  "cv_std": 0.0145,
+  "tn": 926,
+  "fp": 109,
+  "fn": 163,
+  "tp": 211,
+  "acc": 0.807,
+  "prec": 0.6594,
+  "rec": 0.5642,
+  "f1": 0.6081,
+  "auc": 0.8421,
+  "en_riskli": {
+    "toplam_servis": 0.278,
+    "PaperlessBilling_Yes": 0.374,
+    "MultipleLines_Yes": 0.377,
+    "TotalCharges": 0.522,
+    "InternetService_Fiber optic": 1.253
+  },
+  "en_koruyucu": {
+    "Contract_Two year": -1.313,
+    "tenure": -1.25,
+    "Contract_One year": -0.684,
+    "OnlineSecurity_Yes": -0.485,
+    "TechSupport_Yes": -0.434
+  },
+  "en_iyi_esik": 0.269,
+  "esik_f1": 0.6216,
+  "esik_prec": 0.514,
+  "esik_rec": 0.7861,
+  "esik_fn": 80,
+  "esik_fp": 278,
+  "esik_acc": 0.7459
+}
